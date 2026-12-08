@@ -208,8 +208,8 @@ Para ver uma página como imagem:
   de fumo (`subprocess`; saltam se faltar a fonte). Texto novo em `en` obriga a acrescentá-lo
   nas outras 14 línguas, senão `pytest` falha.
 - CI em `.github/workflows/ci.yml`: `ruff check .` e `pytest` em Linux e Windows (Python 3.10 e 3.13).
-- Ambiente local: `.venv` na pasta (ignorada pelo Git). O `python3` do PATH pode apontar para o
-  atalho da Microsoft Store; usar `.venv\Scripts\python.exe`.
+- Ambiente local: `.venv` na pasta (ignorada pelo Git). Usar `.venv\Scripts\python.exe`
+  (o `python3` do PATH é o do Scoop, sem as dependências do projeto).
 - Estrutura: pacote `colortheory` em `src/` (`i18n`, `colour`, `document`, `poster`, `wheel`,
   `tilings`, `patterns`, `wallpapers`, `locales/`); comandos `colortheory-<programa>` ou
   `python3 -m colortheory.<programa>` (com `PYTHONPATH=src` numa cópia sem instalar). O `pytest` já
@@ -220,7 +220,7 @@ Para ver uma página como imagem:
 ## Regras
 
 - Desenho 100% vetorial em ReportLab (página carta em paisagem, 792×612 pt). A página 1 usa a
-  grelha 750×570 (`X()`/`Y()`); as páginas 2–6 usam pontos com origem em baixo à esquerda.
+  grelha 750×570 (`X()`/`Y()`); as outras páginas usam pontos com origem em baixo à esquerda.
 - Texto novo vai para `STRINGS` (en, pt, es) e para `src/colortheory/locales/<programa>.py` nas outras 12
   línguas, nunca diretamente no código de desenho. Os nomes das cores CSS (`CSS_COLOURS`) são
   palavras-chave e não se traduzem.
